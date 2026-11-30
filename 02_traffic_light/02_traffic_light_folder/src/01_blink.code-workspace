@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../../PlatformIO/Projects/01_blink"
+		},
+		{
+			"name": "02_traffic_light",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
