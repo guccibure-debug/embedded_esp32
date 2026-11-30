@@ -1,0 +1,71 @@
+# Prerequisites (�����������, ������������ make � �.�.)
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build directories (����� ������������ � C++ ��������)
+build/
+Debug/
+Release/
+x64/
+x86/
+bin/
+obj/
+out/
+.pio/
+
+# Visual Studio / Visual Studio Code
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vscode/
+.ipch/
+*.sdf
+*.opensdf
+*.cache
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# ������ IDE (CLion, Qt � �.�.)
+.idea/
+*.iml
+
+# ��������� ����� ����������
+*~
+*.swp
+*.tmp
+etc/debug.log
